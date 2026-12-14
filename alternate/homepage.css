@@ -346,7 +346,7 @@ footer {
 }
 
 .column-content {
-  width: min(850px, calc(100vw - 380px)) !important;
+  width: min(700px, calc(100vw - 380px)) !important;
   max-width: none !important;
   margin-left: 300px !important;
 }
