@@ -116,15 +116,15 @@ h2 {
 }
 
 #quarto-document-content > section.level2 {
-  margin: 27px 0 0;
+  margin: 15px 0 0;
 }
 
 #quarto-document-content h2 {
-  margin: 0 0 13px;
+  margin: 0 0 9px;
 }
 
 #quarto-document-content p:has(+ .paper-actions) {
-  margin: 16px 0 4px;
+  margin: 11px 0 3px;
 }
 
 #quarto-document-content p:has(+ .paper-actions) strong {
@@ -137,7 +137,7 @@ h2 {
   align-items: start;
   column-gap: 13px;
   width: 100%;
-  margin: 0 0 12px;
+  margin: 0 0 8px;
   font-size: 13px;
 }
 
@@ -187,7 +187,7 @@ h2 {
   align-items: start;
   vertical-align: baseline;
   width: auto;
-  margin: 0 0 12px 12px;
+  margin: 0 0 8px 12px;
 }
 
 #quarto-document-content section.level2 > details {
@@ -346,7 +346,7 @@ footer {
 }
 
 .column-content {
-  width: min(1100px, calc(100vw - 380px)) !important;
+  width: min(850px, calc(100vw - 380px)) !important;
   max-width: none !important;
   margin-left: 300px !important;
 }
