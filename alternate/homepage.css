@@ -339,7 +339,7 @@ footer {
 
 .layout {
   display: block !important;
-  width: min(calc(100vw - 80px), 1550px) !important;
+  width: min(calc(100vw - 80px), 1000px) !important;
   max-width: none !important;
   margin: 0 auto !important;
   padding-top: 54px !important;
