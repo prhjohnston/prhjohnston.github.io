@@ -56,7 +56,7 @@ Social insurance that pools risk across society typically redistributes downward
 :::
 
 
-**Ethnicity and Climate Attitudes in Africa** [*(with [Devin Caughey](https://devincaughey.github.io/){target="_blank" rel="noopener"} and [Evan Lieberman](https://evanlieb.mit.edu/){target="_blank" rel="noopener"})*]{.coauthors}.
+**Ethnicity and Climate Attitudes in Africa** [*(with [Devin Caughey](https://devincaughey.github.io/){target="_blank" rel="noopener"} and [Evan Lieberman](https://evanlieb.mit.edu/){target="_blank" rel="noopener"})*]{.coauthors}
 
 ::: {.paper-actions}
 <details>
@@ -75,7 +75,7 @@ Africa is the world region most vulnerable to climate change, but climate opinio
 :::
 
 ## Publications 
-**Voters Uncovered: Home Insurance and the Electoral Effects of Climate Costs**\* *Journal of Political Institutions and Political Economy* (2026).
+**"Voters uncovered: home insurance and the electoral effects of climate costs."** *Journal of Political Institutions and Political Economy*, Vol. 7 No. 3 pp. 238–273. [https://doi.org/10.1108/JPIPE-07-2026-0006](https://doi.org/10.1108/JPIPE-07-2026-0006)
 
 ::: {.paper-actions}
 <details>
@@ -84,13 +84,6 @@ Africa is the world region most vulnerable to climate change, but climate opinio
 How do voters react to the financial costs of climate change? I study this question in the context of the growing home insurance crisis in the United States. Drawing on county- and zipcode-level panel data, I examine whether home insurance distress has affected turnout and voter choices in gubernatorial and insurance commissioner elections in the period 2014-2024. I find that home insurance distress is associated with higher turnout and lower rolloff in downballot insurance commissioner races. By contrast, impacts on electoral returns across offices vary and do not provide consistent evidence for partisan or anti-incumbent effects. I interpret these results as indicating that home insurance distress is mobilizing voters, but in the absence of clear partisan issue ownership and messaging from incumbents, not yet systematically affecting their choices. Nevertheless, voter reactions to insurance distress may create incentives for incumbents to protect their constituents from climate costs, posing political risk---but also potentially providing leverage---to private insurers.
 
 
-:::
-</details>
-
-<details>
-<summary> DOI </summary>
-:::{.body}
-[https://doi.org/10.1108/JPIPE-07-2026-0006](https://doi.org/10.1108/JPIPE-07-2026-0006)
 :::
 </details>
 
@@ -119,7 +112,7 @@ How do people adapt to climate change? Although individuals have incentives to r
 </details>
 
 <details>
-<summary> Post-pilot survey draft </summary>
+<summary> Draft </summary>
 ::: {.body}
 [Available here](https://www.dropbox.com/scl/fi/pk1manrwsibjfqp70eys0/sanchez_johnston_adaptation_brazil.pdf?rlkey=kxop3bbdbwzs4pribw7ft8k5h&st=0vvgezef&dl=0){target="_blank" rel="noopener"}
 :::
