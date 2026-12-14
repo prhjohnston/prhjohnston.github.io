@@ -1,0 +1,318 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  --ink: #333;
+  --muted: #777;
+  --link: #267cb9;
+  --rule: #e5e5e5;
+}
+
+html { background: #fff; }
+
+#quarto-header,
+.quarto-title-block,
+#title-block-header {
+  display: none !important;
+}
+
+#quarto-content {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#quarto-content > main.content {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body {
+  margin: 0;
+  padding: 54px 28px 40px;
+  color: var(--ink);
+  background: #fff;
+  font: 15px/1.55 Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+
+.layout {
+  display: block;
+  width: min(100%, 1000px);
+  margin: 0 auto;
+}
+
+.profile {
+  position: fixed;
+  width: 250px;
+  padding-right: 8px;
+}
+
+.profile h1 {
+  margin: 0 0 18px;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.portrait {
+  display: block;
+  width: 190px;
+  height: 190px;
+  margin: 0 0 18px;
+  object-fit: cover;
+  object-position: center 14%;
+}
+
+.profile p { margin: 0 0 8px; }
+.role { color: var(--ink); font-weight: 700; }
+.profile-links { font-size: 13px; }
+
+main {
+  width: 650px;
+  margin-left: 300px;
+}
+
+.column-content {
+  width: 650px;
+  margin-left: 300px;
+}
+
+.intro { padding-bottom: 5px; }
+p { margin: 0 0 14px; }
+
+h2 {
+  margin: 28px 0 13px;
+  color: #222;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.paper { margin: 0 0 17px; }
+.paper h3 {
+  display: inline;
+  margin: 0;
+  color: #333;
+  font-size: 15px;
+  font-weight: 700;
+}
+.coauthors, .note { color: var(--muted); font-size: 13px; font-weight: 400; }
+.coauthors { font-style: italic; }
+.paper > p { margin: 4px 0 0; }
+.actions { display: flex; align-items: baseline; gap: 13px; font-size: 13px; }
+
+/* Keep the rendered homepage copy intact while using the alternate layout. */
+.column-content > p {
+  margin: 0 0 14px;
+}
+
+#quarto-document-content > section.level2 {
+  margin: 27px 0 0;
+}
+
+#quarto-document-content h2 {
+  margin: 0 0 13px;
+}
+
+#quarto-document-content p:has(+ .paper-actions) {
+  margin: 16px 0 4px;
+}
+
+#quarto-document-content p:has(+ .paper-actions) strong {
+  font-weight: 700;
+}
+
+#quarto-document-content .paper-actions {
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: start;
+  column-gap: 13px;
+  width: 100%;
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+#quarto-document-content .paper-actions > details {
+  display: inline;
+}
+
+#quarto-document-content .paper-actions > details[open] {
+  display: block;
+  margin: 0;
+}
+
+#quarto-document-content .paper-actions > .abstract-toggle {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#quarto-document-content .paper-actions > a {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+}
+
+#quarto-document-content .paper-actions > .abstract-body {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-width: 0;
+  max-width: 100%;
+  margin: 5px 0 9px;
+  color: #555;
+  font-size: 14px;
+}
+
+#quarto-document-content .paper-actions > .abstract-body p {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#publications > p:has(+ .paper-actions) {
+  display: inline;
+  margin: 0;
+}
+
+#publications > .paper-actions {
+  display: inline-grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: start;
+  vertical-align: baseline;
+  width: auto;
+  margin: 0 0 12px 12px;
+}
+
+#quarto-document-content section.level2 > details {
+  display: block;
+  margin: 0 0 8px;
+}
+
+#quarto-document-content section.level2 > details > summary {
+  color: #333;
+  font-size: 15px;
+}
+
+#quarto-document-content section.level2 > details[open] > .body {
+  margin: 4px 0 12px;
+  color: #555;
+  font-size: 14px;
+}
+
+details { display: inline; }
+summary {
+  display: inline;
+  color: var(--link);
+  cursor: pointer;
+  list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::marker { content: ""; }
+summary:hover { text-decoration: underline; }
+details[open] { display: block; margin-top: 6px; }
+details[open] summary { display: inline-block; margin-bottom: 5px; }
+details p { margin: 0 0 9px; color: #555; font-size: 14px; }
+
+footer {
+  margin-top: 38px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  color: #999;
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  body { padding: 28px 22px; }
+  .layout { width: 100%; }
+  .profile { position: static; width: auto; padding: 0; margin-bottom: 30px; }
+  .profile h1 { margin-bottom: 14px; }
+  .portrait { width: 150px; height: 150px; }
+  main { width: 100%; margin: 0; }
+  .column-content { width: 100%; margin: 0; }
+  h2 { margin-top: 24px; }
+}
+
+/* Isolate the Minimal-style page from the main site's Quarto theme. */
+#quarto-content {
+  display: block !important;
+}
+
+#quarto-content > main.content {
+  display: block !important;
+}
+
+.layout {
+  width: min(100%, 1250px);
+}
+
+.column-content {
+  width: min(900px, calc(100% - 300px));
+}
+
+.profile > section.level1 {
+  margin: 0;
+  padding: 0;
+}
+
+#quarto-document-content h2 {
+  display: block !important;
+  align-items: initial !important;
+  gap: 0 !important;
+  margin: 28px 0 13px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  color: #222 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.3 !important;
+  text-transform: none !important;
+}
+
+#quarto-document-content h2::before,
+#quarto-document-content h2::after {
+  display: none !important;
+  content: none !important;
+}
+
+#quarto-document-content a {
+  border: 0 !important;
+  text-decoration: none;
+}
+
+#quarto-document-content a:hover,
+#quarto-document-content a:focus-visible {
+  text-decoration: underline;
+}
+
+#quarto-document-content .paper-actions > details > summary {
+  padding: 0 !important;
+  border: 0 !important;
+  color: var(--link) !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+@media (min-width: 761px) {
+  .column-content {
+    width: min(900px, calc(100% - 300px));
+  }
+}
+
+@media (max-width: 760px) {
+  .column-content {
+    width: 100%;
+    margin: 0;
+  }
+}
